@@ -112,3 +112,37 @@
 软件提供微信和支付宝赞赏入口。赞赏完全自愿，不影响本地心率读取和基础挂件功能，所得支持将用于域名服务器维护以及升级更新更多网络功能服务等。
 
 赞赏时请在备注中填写**“设备 ID 后 4 位”**便于核对；核对完成后可获得相应身份或小惊喜。
+
+---
+
+## 设备支持（基于设备数据）
+
+**小米**
+Xiaomi Smart Band 10 Pro、Xiaomi Smart Band 9 Pro、Xiaomi Smart Band 10、Xiaomi Smart Band 11、Xiaomi Smart Band 9、Xiaomi Smart Band 7、Xiaomi Watch 5、Xiaomi Watch 5 eSIM、Xiaomi Watch S4、Xiaomi Watch S4 eSIM、Xiaomi Watch S5 eSIM 46mm、XiaoMiao HR、Xiaomi
+
+**华为**
+HUAWEI Band HR、HUAWEI WATCH HR、HUAWEI WATCH 4 Pro、HUAWEI WATCH 4、HUAWEI Band 11 Pro、HUAWEI WATCH 6 Pro、HUAWEI WATCH GT 5 Pro
+
+**荣耀**
+HONOR WATCH HR、HONOR Band 11 Lite、HONOR Band 11 Pro GPS、HONOR Band 10 HR、HONOR Watch 6 Plus
+
+**红米**
+REDMI Watch 6、REDMI Watch 5
+
+**OPPO**
+OPPO Watch、OPPO Watch X2、OPPO Watch 2、OPPO Watch S2
+
+**vivo**
+vivo WATCH GT2、vivo WATCH GT、vivo WATCH 3
+
+**iQOO**
+iQOO WATCH GT2、iQOO WATCH GT
+
+**Amazfit**
+Amazfit Balance、Amazfit T-Rex 2
+
+**其他品牌**
+OnePlus Watch 2、Keep B6、Forerunner（Garmin）、Polar H10、XOSS_X2P
+
+**iPhone / 自定义名**
+xinlvguangbo-Iphone、iPhone、HR50、Heart Rate Monitor、HRM Belt、HRMPro+、HW9、Yuezhi、CMB590659、CIRQA Smar、47950-113、51331-1、58938-225
