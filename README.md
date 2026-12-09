@@ -115,7 +115,7 @@
 
 ---
 
-## 设备支持（基于设备数据）
+## 设备支持（基于收集数据，理论支持蓝牙心率广播协议的都支持）
 
 **小米**
 Xiaomi Smart Band 10 Pro、Xiaomi Smart Band 9 Pro、Xiaomi Smart Band 10、Xiaomi Smart Band 11、Xiaomi Smart Band 9、Xiaomi Smart Band 7、Xiaomi Watch 5、Xiaomi Watch 5 eSIM、Xiaomi Watch S4、Xiaomi Watch S4 eSIM、Xiaomi Watch S5 eSIM 46mm、XiaoMiao HR、Xiaomi
